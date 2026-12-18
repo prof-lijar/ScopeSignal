@@ -8,26 +8,30 @@ Project and team: **ScopeSignal** · 2026 LangChain Personal Agent Hackathon.
 
 ## Quick start
 
-Python 3.11+ recommended. The live agent uses LangChain Deep Agents and LiteLLM to access Gemini or other model providers. API keys are supplied through environment variables, never through the UI or source files.
+Python 3.11+ recommended. The live agent uses LangChain Deep Agents and LiteLLM to access Gemini or other model providers. Live mode automatically loads the project-root `.env` file. The file is ignored by Git.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-export SCOPESIGNAL_MODEL=gemini/gemini-3.5-flash-lite
-read -rsp 'Gemini API key: ' GEMINI_API_KEY; echo
-export GEMINI_API_KEY
+cp .env.example .env
+```
+
+Open `.env` and fill in your Gemini key:
+
+```dotenv
+SCOPESIGNAL_MODEL=gemini/gemini-3.5-flash-lite
+GEMINI_API_KEY=your-gemini-api-key
 ```
 
 Set `SCOPESIGNAL_MODEL` to a LiteLLM `provider/model` identifier supported by your account. LiteLLM reads the relevant provider credentials (for example `GEMINI_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, or `OPENROUTER_API_KEY`). An explicit `SCOPESIGNAL_API_KEY` overrides the provider credential. The agent uses LangChain's `ChatLiteLLM` with tool-based structured output and no streaming.
 
-For a LiteLLM proxy or another OpenAI-compatible gateway, use the gateway URL and its configured model alias:
+For a LiteLLM proxy or another OpenAI-compatible gateway, set these values in `.env` using the configured model alias:
 
-```bash
-export SCOPESIGNAL_BASE_URL=http://localhost:4000/v1
-export SCOPESIGNAL_MODEL=gemini-3.5-flash-lite
-read -rsp 'Gateway API key: ' SCOPESIGNAL_API_KEY; echo
-export SCOPESIGNAL_API_KEY
+```dotenv
+SCOPESIGNAL_BASE_URL=http://localhost:4000/v1
+SCOPESIGNAL_MODEL=gemini-3.5-flash-lite
+SCOPESIGNAL_API_KEY=your-gateway-api-key
 ```
 
 `LITELLM_API_BASE`, `LITELLM_API_KEY`, `OPENAI_BASE_URL`, and `OPENAI_API_KEY` are also accepted for a gateway. For OpenRouter directly, use a LiteLLM identifier such as `openrouter/google/<model>` with `OPENROUTER_API_KEY`. The configured model must support multi-step tool calling. See the [LiteLLM provider reference](https://docs.litellm.ai/docs/providers) for provider-specific configuration.
@@ -41,13 +45,12 @@ python -m scopesignal --mode live --serve
 
 Open **http://127.0.0.1:8765**. Click **Receive next message** to replay the events. After the first request, leave the draft pending. The next message is a semantic duplicate. The correction supersedes the checkout draft and creates a smaller analytics quote. Decline it, then proceed with the remaining scenarios. The local outbox is only written after explicit approval. The video should show the mode badge `Live Deep Agents` once a real run has been verified. Commit the synthetic-sample live trace after reviewing it, so the judges can reproduce the fixed source snapshot. Do not commit traces from private client data.
 
-Optional LangSmith cloud traces for the synthetic samples:
+Optional LangSmith cloud traces for the synthetic samples, in `.env`:
 
-```bash
-export LANGSMITH_TRACING=true
-export LANGSMITH_PROJECT=scopesignal-hackathon
-read -rsp 'LangSmith key: ' LANGSMITH_API_KEY; echo
-export LANGSMITH_API_KEY
+```dotenv
+LANGSMITH_TRACING=true
+LANGSMITH_PROJECT=scopesignal-hackathon
+LANGSMITH_API_KEY=your-langsmith-api-key
 ```
 
 Every judgment already emits a local JSON audit record with the original event, profile, retrieved tool outputs, judgment, citations, draft, reason and approval history.

@@ -1,3 +1,4 @@
 deepagents>=0.5.4,<1
 langchain-litellm>=0.6.3,<1
 litellm>=1.109,<2
+python-dotenv>=1.0,<2

@@ -24,6 +24,9 @@ def main():
         events=json.loads(args.events.read_text())
     if args.mode=='live':
         try:
+            from dotenv import load_dotenv
+
+            load_dotenv(ROOT / '.env')
             import deepagents, langchain_litellm, litellm
         except ImportError:
             p.error('Install dependencies with python -m pip install -r requirements.txt.')
