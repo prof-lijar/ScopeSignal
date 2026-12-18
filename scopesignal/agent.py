@@ -2,13 +2,33 @@ import os
 from typing import Literal
 
 
+def create_model():
+    """Use LiteLLM for direct provider calls or an OpenAI-compatible gateway."""
+    from langchain_litellm import ChatLiteLLM
+
+    base_url = (os.environ.get('SCOPESIGNAL_BASE_URL')
+                or os.environ.get('LITELLM_API_BASE')
+                or os.environ.get('OPENAI_BASE_URL'))
+    model_name = os.environ.get('SCOPESIGNAL_MODEL') or 'gemini-3.5-flash-lite'
+    api_key = os.environ.get('SCOPESIGNAL_API_KEY')
+    if base_url:
+        # LiteLLM treats an OpenAI-compatible proxy as the OpenAI provider.
+        # Preserve the proxy's configured model alias, including any slashes.
+        model_name = model_name if model_name.startswith('openai/') else f'openai/{model_name}'
+        api_key = api_key or os.environ.get('LITELLM_API_KEY') or os.environ.get('OPENAI_API_KEY')
+    elif model_name.startswith('gemini-'):
+        model_name = f'gemini/{model_name}'
+
+    return ChatLiteLLM(model=model_name, api_key=api_key, api_base=base_url,
+                       temperature=0, request_timeout=60, max_retries=1, streaming=False)
+
+
 def deep_judge(event, read):
     """Run the actual Deep Agents harness, with read-only evidence tools."""
     from deepagents import create_deep_agent
     from langchain_core.tools import tool
     from pydantic import BaseModel, Field
     from langchain.agents.structured_output import ToolStrategy
-    from langchain_openai import ChatOpenAI
 
     class Judgment(BaseModel):
         intent: Literal['request', 'cancel', 'irrelevant', 'uncertain']
@@ -33,11 +53,7 @@ def deep_judge(event, read):
         """Read the prior judgment, draft and approval state of this thread."""
         return read('history')
 
-    api_key = os.environ.get('SCOPESIGNAL_API_KEY') or os.environ.get('GEMINI_API_KEY') or os.environ.get('OPENAI_API_KEY')
-    base_url = os.environ.get('SCOPESIGNAL_BASE_URL') or os.environ.get('OPENAI_BASE_URL') or 'https://generativelanguage.googleapis.com/v1beta/openai/'
-    model_name = os.environ.get('SCOPESIGNAL_MODEL', 'gemini-3.5-flash-lite')
-    model = ChatOpenAI(model=model_name, api_key=api_key, base_url=base_url,
-                       temperature=0, timeout=60, max_retries=1, use_responses_api=False)
+    model = create_model()
     agent = create_deep_agent(
         model=model,
         tools=[read_message, read_project, read_history],

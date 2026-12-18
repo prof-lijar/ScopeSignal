@@ -1,6 +1,5 @@
 import argparse
 import json
-import os
 from pathlib import Path
 from .engine import Engine
 
@@ -24,10 +23,8 @@ def main():
     if args.events:
         events=json.loads(args.events.read_text())
     if args.mode=='live':
-        if not any(os.environ.get(k) for k in ('SCOPESIGNAL_API_KEY','GEMINI_API_KEY','OPENAI_API_KEY')):
-            p.error('Configure SCOPESIGNAL_API_KEY, GEMINI_API_KEY or OPENAI_API_KEY for live mode.')
         try:
-            import deepagents, langchain_openai
+            import deepagents, langchain_litellm, litellm
         except ImportError:
             p.error('Install dependencies with python -m pip install -r requirements.txt.')
     if args.serve:

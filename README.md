@@ -8,19 +8,29 @@ Project and team: **ScopeSignal** · 2026 LangChain Personal Agent Hackathon.
 
 ## Quick start
 
-Python 3.11+ recommended. The live agent uses LangChain Deep Agents and an OpenAI-compatible Gemini endpoint. API keys are supplied through environment variables, never through the UI or source files.
+Python 3.11+ recommended. The live agent uses LangChain Deep Agents and LiteLLM to access Gemini or other model providers. API keys are supplied through environment variables, never through the UI or source files.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-export SCOPESIGNAL_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/
+export SCOPESIGNAL_MODEL=gemini/gemini-3.5-flash-lite
+read -rsp 'Gemini API key: ' GEMINI_API_KEY; echo
+export GEMINI_API_KEY
+```
+
+Set `SCOPESIGNAL_MODEL` to a LiteLLM `provider/model` identifier supported by your account. LiteLLM reads the relevant provider credentials (for example `GEMINI_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, or `OPENROUTER_API_KEY`). An explicit `SCOPESIGNAL_API_KEY` overrides the provider credential. The agent uses LangChain's `ChatLiteLLM` with tool-based structured output and no streaming.
+
+For a LiteLLM proxy or another OpenAI-compatible gateway, use the gateway URL and its configured model alias:
+
+```bash
+export SCOPESIGNAL_BASE_URL=http://localhost:4000/v1
 export SCOPESIGNAL_MODEL=gemini-3.5-flash-lite
-read -rsp 'Gemini API key: ' SCOPESIGNAL_API_KEY; echo
+read -rsp 'Gateway API key: ' SCOPESIGNAL_API_KEY; echo
 export SCOPESIGNAL_API_KEY
 ```
 
-Set `SCOPESIGNAL_MODEL` to the Gemini model available on your gateway. For OpenRouter use `https://openrouter.ai/api/v1`, your OpenRouter key, and the corresponding `google/...` model ID. For another OpenAI-compatible gateway, set its URL, model and key. `GEMINI_API_KEY`, `OPENAI_API_KEY`, and `OPENAI_BASE_URL` are also supported. The agent uses explicit tool-based structured output, Chat Completions, and no streaming to reduce compatibility issues. If a gateway cannot preserve Gemini tool-call history, choose a gateway with tested multistep function calling.
+`LITELLM_API_BASE`, `LITELLM_API_KEY`, `OPENAI_BASE_URL`, and `OPENAI_API_KEY` are also accepted for a gateway. For OpenRouter directly, use a LiteLLM identifier such as `openrouter/google/<model>` with `OPENROUTER_API_KEY`. The configured model must support multi-step tool calling. See the [LiteLLM provider reference](https://docs.litellm.ai/docs/providers) for provider-specific configuration.
 
 ### Live Deep Agents replay (required for judging)
 
@@ -115,7 +125,7 @@ The same analytics input under a one-hour courtesy limit generates a draft and u
 
 ## Reproduction and status
 
-All code, sample data, UI and submission materials were created for the hackathon. Existing libraries are Deep Agents, LangChain, LangChain OpenAI integration and Python's standard library. No prior project was reused. Source code is in this repository. Pin the final commit before submission.
+All code, sample data, UI and submission materials were created for the hackathon. Existing libraries are Deep Agents, LangChain, LangChain LiteLLM integration, LiteLLM and Python's standard library. No prior project was reused. Source code is in this repository. Pin the final commit before submission.
 
 The current developer environment blocks network package installation, credentialed model requests and local server sockets. Offline policy tests ran successfully. Live Gemini / Deep Agents execution, browser runtime verification and real judge submission still require a normal network-enabled environment with a key. No claimed execution trace is fabricated. Known prototype limits include in-memory single-user state, local event replay, a finite estimate catalog, no real delivery, no attachment ingestion, and no measurement of real-world benefit. A missing source, unrecognized item or model error is held for review.
 
