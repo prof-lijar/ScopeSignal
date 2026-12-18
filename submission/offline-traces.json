@@ -1,0 +1,1468 @@
+{
+  "mode": "offline",
+  "records": [
+    {
+      "id": "r001",
+      "timestamp": "2026-12-18T02:17:38.707235+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e01",
+        "thread": "launch",
+        "revision": 1,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "One small addition before launch",
+        "text": "Could we also add payment checkout before Friday? The launch date is still fixed."
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 1,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e01",
+            "thread": "launch",
+            "revision": 1,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "One small addition before launch",
+            "text": "Could we also add payment checkout before Friday? The launch date is still fixed."
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 1,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {}
+        }
+      ],
+      "status": "draft",
+      "reason": "Additional effort exceeds your personal limits; approval required.",
+      "evidence": [
+        "Could we also add payment checkout before Friday? The launch date is still fixed.",
+        "Payment checkout, authentication and analytics are excluded; quote separately."
+      ],
+      "draft": "Hi Jisoo,\n\nThanks for the update! Payment checkout would be additional to our agreed scope. My estimate is 8 hours (KRW 720,000). It exceeds the 5 hours available before launch by 3 hours. We can keep the current launch and schedule the addition afterward, or review the date together. Would you like to proceed with a separate change request?\n\nBest,\nMinji",
+      "judgment": {
+        "intent": "request",
+        "items": [
+          "checkout"
+        ],
+        "unknown": false,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Could we also add payment checkout before Friday? The launch date is still fixed.",
+          "Payment checkout, authentication and analytics are excluded; quote separately."
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      },
+      "impact": {
+        "hours": 8,
+        "fee_krw": 720000,
+        "overflow_hours": 3,
+        "items": [
+          "Payment checkout"
+        ]
+      },
+      "agent_reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan.",
+      "scope_refs": [
+        {
+          "id": "S4",
+          "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+        }
+      ],
+      "approval": "superseded"
+    },
+    {
+      "id": "r002",
+      "timestamp": "2026-12-18T02:17:38.707552+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e02",
+        "thread": "launch",
+        "revision": 2,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "Following up",
+        "text": "Just checking: can customers pay on the site before Friday?"
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 1,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e02",
+            "thread": "launch",
+            "revision": 2,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "Following up",
+            "text": "Just checking: can customers pay on the site before Friday?"
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 1,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {
+            "revision": 1,
+            "signature": [
+              "checkout"
+            ],
+            "record_id": "r001",
+            "status": "pending"
+          }
+        }
+      ],
+      "status": "silent",
+      "reason": "Same requested features already handled in this thread.",
+      "evidence": [
+        "Just checking: can customers pay on the site before Friday?",
+        "Payment checkout, authentication and analytics are excluded; quote separately."
+      ],
+      "draft": null,
+      "judgment": {
+        "intent": "request",
+        "items": [
+          "checkout"
+        ],
+        "unknown": false,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Just checking: can customers pay on the site before Friday?",
+          "Payment checkout, authentication and analytics are excluded; quote separately."
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      }
+    },
+    {
+      "id": "r003",
+      "timestamp": "2026-12-18T02:17:38.707772+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e03",
+        "thread": "launch",
+        "revision": 3,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "Correction to request",
+        "text": "Actually, forget payment checkout. Could we just add analytics tracking?"
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 1,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e03",
+            "thread": "launch",
+            "revision": 3,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "Correction to request",
+            "text": "Actually, forget payment checkout. Could we just add analytics tracking?"
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 1,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {
+            "revision": 2,
+            "signature": [
+              "checkout"
+            ],
+            "record_id": "r001",
+            "status": "pending"
+          }
+        }
+      ],
+      "status": "draft",
+      "reason": "Additional effort exceeds your personal limits; approval required.",
+      "evidence": [
+        "Actually, forget payment checkout. Could we just add analytics tracking?",
+        "Payment checkout, authentication and analytics are excluded; quote separately."
+      ],
+      "draft": "Hi Jisoo,\n\nThanks for the update! Analytics tracking would be additional to our agreed scope. My estimate is 2 hours (KRW 180,000). We can discuss adding it within the available schedule. Would you like to proceed with a separate change request?\n\nBest,\nMinji",
+      "judgment": {
+        "intent": "request",
+        "items": [
+          "analytics"
+        ],
+        "unknown": false,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Actually, forget payment checkout. Could we just add analytics tracking?",
+          "Payment checkout, authentication and analytics are excluded; quote separately."
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      },
+      "impact": {
+        "hours": 2,
+        "fee_krw": 180000,
+        "overflow_hours": 0,
+        "items": [
+          "Analytics tracking"
+        ]
+      },
+      "agent_reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan.",
+      "scope_refs": [
+        {
+          "id": "S4",
+          "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+        }
+      ],
+      "approval": "rejected"
+    },
+    {
+      "id": "r004",
+      "timestamp": "2026-12-18T02:17:38.707944+00:00",
+      "mode": "offline",
+      "status": "rejected",
+      "reason": "Explicit user decision; no outbox entry created.",
+      "record_id": "r003",
+      "tools": [],
+      "evidence": [],
+      "draft": null
+    },
+    {
+      "id": "r005",
+      "timestamp": "2026-12-18T02:17:38.707999+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e04",
+        "thread": "copy",
+        "revision": 1,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "Copy tweak",
+        "text": "Please revise the landing page copy as discussed."
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 1,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e04",
+            "thread": "copy",
+            "revision": 1,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "Copy tweak",
+            "text": "Please revise the landing page copy as discussed."
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 1,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {}
+        }
+      ],
+      "status": "silent",
+      "reason": "Included in agreed scope or within your courtesy allowance and capacity.",
+      "evidence": [
+        "Please revise the landing page copy as discussed.",
+        "One round of copy and color revisions is included."
+      ],
+      "draft": null,
+      "judgment": {
+        "intent": "request",
+        "items": [
+          "copy"
+        ],
+        "unknown": false,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Please revise the landing page copy as discussed.",
+          "One round of copy and color revisions is included."
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      },
+      "impact": {
+        "hours": 0,
+        "fee_krw": 0,
+        "overflow_hours": 0,
+        "items": []
+      }
+    },
+    {
+      "id": "r006",
+      "timestamp": "2026-12-18T02:17:38.708195+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e05",
+        "thread": "thanks",
+        "revision": 1,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "Thanks",
+        "text": "Thanks, looks great!"
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 1,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e05",
+            "thread": "thanks",
+            "revision": 1,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "Thanks",
+            "text": "Thanks, looks great!"
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 1,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {}
+        }
+      ],
+      "status": "silent",
+      "reason": "No actionable request; existing state preserved.",
+      "evidence": [
+        "Thanks, looks great!"
+      ],
+      "draft": null,
+      "judgment": {
+        "intent": "irrelevant",
+        "items": [],
+        "unknown": false,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Thanks, looks great!"
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      }
+    },
+    {
+      "id": "r007",
+      "timestamp": "2026-12-18T02:17:38.708386+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e06",
+        "thread": "launch",
+        "revision": 4,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "Analytics follow-up",
+        "text": "Please add analytics tracking before Friday."
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 1,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e06",
+            "thread": "launch",
+            "revision": 4,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "Analytics follow-up",
+            "text": "Please add analytics tracking before Friday."
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 1,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {
+            "revision": 3,
+            "signature": [
+              "analytics"
+            ],
+            "record_id": "r003",
+            "status": "rejected"
+          }
+        }
+      ],
+      "status": "silent",
+      "reason": "Same requested features already handled in this thread.",
+      "evidence": [
+        "Please add analytics tracking before Friday.",
+        "Payment checkout, authentication and analytics are excluded; quote separately."
+      ],
+      "draft": null,
+      "judgment": {
+        "intent": "request",
+        "items": [
+          "analytics"
+        ],
+        "unknown": false,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Please add analytics tracking before Friday.",
+          "Payment checkout, authentication and analytics are excluded; quote separately."
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      }
+    },
+    {
+      "id": "r008",
+      "timestamp": "2026-12-18T02:17:38.708585+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e07",
+        "thread": "login",
+        "revision": 1,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "Login feature",
+        "text": "Can you add customer authentication?"
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 1,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e07",
+            "thread": "login",
+            "revision": 1,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "Login feature",
+            "text": "Can you add customer authentication?"
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 1,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {}
+        }
+      ],
+      "status": "draft",
+      "reason": "Additional effort exceeds your personal limits; approval required.",
+      "evidence": [
+        "Can you add customer authentication?",
+        "Payment checkout, authentication and analytics are excluded; quote separately."
+      ],
+      "draft": "Hi Jisoo,\n\nThanks for the update! Authentication would be additional to our agreed scope. My estimate is 6 hours (KRW 540,000). It exceeds the 5 hours available before launch by 1 hours. We can keep the current launch and schedule the addition afterward, or review the date together. Would you like to proceed with a separate change request?\n\nBest,\nMinji",
+      "judgment": {
+        "intent": "request",
+        "items": [
+          "auth"
+        ],
+        "unknown": false,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Can you add customer authentication?",
+          "Payment checkout, authentication and analytics are excluded; quote separately."
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      },
+      "impact": {
+        "hours": 6,
+        "fee_krw": 540000,
+        "overflow_hours": 1,
+        "items": [
+          "Authentication"
+        ]
+      },
+      "agent_reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan.",
+      "scope_refs": [
+        {
+          "id": "S4",
+          "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+        }
+      ],
+      "approval": "superseded"
+    },
+    {
+      "id": "r009",
+      "timestamp": "2026-12-18T02:17:38.708777+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e08",
+        "thread": "login",
+        "revision": 2,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "Cancellation",
+        "text": "Never mind, cancel the authentication request."
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 1,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e08",
+            "thread": "login",
+            "revision": 2,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "Cancellation",
+            "text": "Never mind, cancel the authentication request."
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 1,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {
+            "revision": 1,
+            "signature": [
+              "auth"
+            ],
+            "record_id": "r008",
+            "status": "pending"
+          }
+        }
+      ],
+      "status": "cancelled",
+      "reason": "Client withdrew request; pending draft revoked.",
+      "evidence": [
+        "Never mind, cancel the authentication request.",
+        "Payment checkout, authentication and analytics are excluded; quote separately."
+      ],
+      "draft": null,
+      "judgment": {
+        "intent": "cancel",
+        "items": [],
+        "unknown": false,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Never mind, cancel the authentication request.",
+          "Payment checkout, authentication and analytics are excluded; quote separately."
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      }
+    },
+    {
+      "id": "r010",
+      "timestamp": "2026-12-18T02:17:38.708969+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e09",
+        "thread": "unknown",
+        "revision": 1,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "Another integration",
+        "text": "Can you connect our warehouse system?"
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 1,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e09",
+            "thread": "unknown",
+            "revision": 1,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "Another integration",
+            "text": "Can you connect our warehouse system?"
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 1,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {}
+        }
+      ],
+      "status": "hold",
+      "reason": "Unclear or unestimated work; review manually before quoting.",
+      "evidence": [
+        "Can you connect our warehouse system?"
+      ],
+      "draft": null,
+      "judgment": {
+        "intent": "request",
+        "items": [],
+        "unknown": true,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Can you connect our warehouse system?"
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      }
+    },
+    {
+      "id": "r011",
+      "timestamp": "2026-12-18T02:17:38.709173+00:00",
+      "mode": "offline",
+      "event": {
+        "id": "e10",
+        "thread": "analytics-new",
+        "revision": 1,
+        "sender": "Jisoo / Studio Haneul",
+        "subject": "Separate reporting request",
+        "text": "Can we add analytics tracking?"
+      },
+      "profile": {
+        "name": "Minji",
+        "role": "Independent web developer",
+        "goal": "Protect Friday launch and avoid unpaid extras",
+        "rate_krw": 90000,
+        "courtesy_hours": 3,
+        "tone": "warm and concise",
+        "remaining_hours": 5
+      },
+      "tools": [
+        {
+          "tool": "read_message",
+          "output": {
+            "id": "e10",
+            "thread": "analytics-new",
+            "revision": 1,
+            "sender": "Jisoo / Studio Haneul",
+            "subject": "Separate reporting request",
+            "text": "Can we add analytics tracking?"
+          }
+        },
+        {
+          "tool": "read_project",
+          "output": {
+            "user": {
+              "name": "Minji",
+              "role": "Independent web developer",
+              "goal": "Protect Friday launch and avoid unpaid extras",
+              "rate_krw": 90000,
+              "courtesy_hours": 3,
+              "tone": "warm and concise",
+              "remaining_hours": 5
+            },
+            "project": "Studio Haneul website",
+            "deadline": "2026-12-25",
+            "scope": [
+              {
+                "id": "S1",
+                "text": "Landing page and responsive layouts are included."
+              },
+              {
+                "id": "S2",
+                "text": "One contact form with email delivery is included."
+              },
+              {
+                "id": "S3",
+                "text": "One round of copy and color revisions is included."
+              },
+              {
+                "id": "S4",
+                "text": "Payment checkout, authentication and analytics are excluded; quote separately."
+              }
+            ],
+            "catalog": [
+              {
+                "id": "checkout",
+                "label": "Payment checkout",
+                "hours": 8,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "analytics",
+                "label": "Analytics tracking",
+                "hours": 2,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "auth",
+                "label": "Authentication",
+                "hours": 6,
+                "scope": "S4",
+                "included": false
+              },
+              {
+                "id": "copy",
+                "label": "Copy revision",
+                "hours": 1,
+                "scope": "S3",
+                "included": true
+              },
+              {
+                "id": "contact",
+                "label": "Contact form",
+                "hours": 2,
+                "scope": "S2",
+                "included": true
+              },
+              {
+                "id": "landing",
+                "label": "Landing page layout",
+                "hours": 2,
+                "scope": "S1",
+                "included": true
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_history",
+          "output": {}
+        }
+      ],
+      "status": "silent",
+      "reason": "Included in agreed scope or within your courtesy allowance and capacity.",
+      "evidence": [
+        "Can we add analytics tracking?",
+        "Payment checkout, authentication and analytics are excluded; quote separately."
+      ],
+      "draft": null,
+      "judgment": {
+        "intent": "request",
+        "items": [
+          "analytics"
+        ],
+        "unknown": false,
+        "rationale": "Offline reference classification from explicit sample vocabulary.",
+        "evidence": [
+          "Can we add analytics tracking?",
+          "Payment checkout, authentication and analytics are excluded; quote separately."
+        ],
+        "reply": "Thanks for the update! I can review this addition with you before we adjust the agreed plan."
+      },
+      "impact": {
+        "hours": 2,
+        "fee_krw": 180000,
+        "overflow_hours": 0,
+        "items": [
+          "Analytics tracking"
+        ]
+      }
+    }
+  ],
+  "outbox": [],
+  "mismatches": 0
+}

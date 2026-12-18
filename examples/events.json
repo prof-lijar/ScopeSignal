@@ -1,0 +1,12 @@
+[
+ {"id":"e01","thread":"launch","revision":1,"sender":"Jisoo / Studio Haneul","subject":"One small addition before launch","text":"Could we also add payment checkout before Friday? The launch date is still fixed.","expected":"draft"},
+ {"id":"e02","thread":"launch","revision":2,"sender":"Jisoo / Studio Haneul","subject":"Following up","text":"Just checking: can customers pay on the site before Friday?","expected":"silent"},
+ {"id":"e03","thread":"launch","revision":3,"sender":"Jisoo / Studio Haneul","subject":"Correction to request","text":"Actually, forget payment checkout. Could we just add analytics tracking?","expected":"draft"},
+ {"id":"e04","thread":"copy","revision":1,"sender":"Jisoo / Studio Haneul","subject":"Copy tweak","text":"Please revise the landing page copy as discussed.","expected":"silent"},
+ {"id":"e05","thread":"thanks","revision":1,"sender":"Jisoo / Studio Haneul","subject":"Thanks","text":"Thanks, looks great!","expected":"silent"},
+ {"id":"e06","thread":"launch","revision":4,"sender":"Jisoo / Studio Haneul","subject":"Analytics follow-up","text":"Please add analytics tracking before Friday.","expected":"silent"},
+ {"id":"e07","thread":"login","revision":1,"sender":"Jisoo / Studio Haneul","subject":"Login feature","text":"Can you add customer authentication?","expected":"draft"},
+ {"id":"e08","thread":"login","revision":2,"sender":"Jisoo / Studio Haneul","subject":"Cancellation","text":"Never mind, cancel the authentication request.","expected":"cancelled"},
+ {"id":"e09","thread":"unknown","revision":1,"sender":"Jisoo / Studio Haneul","subject":"Another integration","text":"Can you connect our warehouse system?","expected":"hold"},
+ {"id":"e10","thread":"analytics-new","revision":1,"sender":"Jisoo / Studio Haneul","subject":"Separate reporting request","text":"Can we add analytics tracking?","profile":{"courtesy_hours":3},"expected":"silent"}
+]

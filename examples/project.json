@@ -1,0 +1,6 @@
+{
+  "user": {"name":"Minji","role":"Independent web developer","goal":"Protect Friday launch and avoid unpaid extras","rate_krw":90000,"courtesy_hours":1,"tone":"warm and concise","remaining_hours":5},
+  "project":"Studio Haneul website", "deadline":"2026-12-25",
+  "scope":[{"id":"S1","text":"Landing page and responsive layouts are included."},{"id":"S2","text":"One contact form with email delivery is included."},{"id":"S3","text":"One round of copy and color revisions is included."},{"id":"S4","text":"Payment checkout, authentication and analytics are excluded; quote separately."}],
+  "catalog":[{"id":"checkout","label":"Payment checkout","hours":8,"scope":"S4","included":false},{"id":"analytics","label":"Analytics tracking","hours":2,"scope":"S4","included":false},{"id":"auth","label":"Authentication","hours":6,"scope":"S4","included":false},{"id":"copy","label":"Copy revision","hours":1,"scope":"S3","included":true},{"id":"contact","label":"Contact form","hours":2,"scope":"S2","included":true},{"id":"landing","label":"Landing page layout","hours":2,"scope":"S1","included":true}]
+}
