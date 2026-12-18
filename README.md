@@ -29,7 +29,7 @@ python -m scopesignal --mode live --output submission/live-traces.json
 python -m scopesignal --mode live --serve
 ```
 
-Open **http://127.0.0.1:8765**. Click **Receive next message** to replay the events. After the first request, leave the draft pending. The next message is a semantic duplicate. The correction supersedes the checkout draft and creates a smaller analytics quote. Decline it, then proceed with the remaining scenarios. The local outbox is only written after explicit approval. The video should show the mode badge `Live Deep Agents` once a real run has been verified.
+Open **http://127.0.0.1:8765**. Click **Receive next message** to replay the events. After the first request, leave the draft pending. The next message is a semantic duplicate. The correction supersedes the checkout draft and creates a smaller analytics quote. Decline it, then proceed with the remaining scenarios. The local outbox is only written after explicit approval. The video should show the mode badge `Live Deep Agents` once a real run has been verified. Commit the synthetic-sample live trace after reviewing it, so the judges can reproduce the fixed source snapshot. Do not commit traces from private client data.
 
 Optional LangSmith cloud traces for the synthetic samples:
 
@@ -111,7 +111,7 @@ The same analytics input under a one-hour courtesy limit generates a draft and u
 - `scopesignal/server.py` local browser app and event replay
 - `examples/` fictional project, preferences and messages
 - `tests/` regression checks for duplicate requests, changed preferences, stale approvals and evidence
-- `submission/` ten-page PDF, video materials and offline audit records
+- `submission/` ten-page PDF, 134-second offline reference movie, Korean live-demo script and offline audit records
 
 ## Reproduction and status
 
